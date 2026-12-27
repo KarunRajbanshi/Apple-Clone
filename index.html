@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple Store Nepal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- HEADER -->
+
+    <header>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-controls="drawerMenu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="#top" class="brand">Apple</a>
+
+        <nav class="desktop-nav">
+            <a href="#products" data-category-link data-category="iPhone">iPhone</a>
+            <a href="#products" data-category-link data-category="Mac">Mac</a>
+            <a href="#products" data-category-link data-category="iPad">iPad</a>
+            <a href="#products" data-category-link data-category="Watch">Watch</a>
+            <a href="#products" data-category-link data-category="AirPods">AirPods</a>
+        </nav>
+
+        <button class="cart-btn" id="openCartBtn">
+            Bag <span id="cartCount">0</span>
+        </button>
+
+    </header>
+
+
+    <!-- NAVIGATION DRAWER -->
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <nav class="drawer-menu" id="drawerMenu">
+
+        <div class="menu-head">
+            <h2>Apple Store</h2>
+            <button class="close-btn" id="closeMenuBtn">✕</button>
+        </div>
+
+        <a href="#products" class="menu-link" data-category-link data-category="iPhone">iPhone</a>
+        <a href="#products" class="menu-link" data-category-link data-category="Mac">Mac</a>
+        <a href="#products" class="menu-link" data-category-link data-category="iPad">iPad</a>
+        <a href="#products" class="menu-link" data-category-link data-category="Watch">Apple Watch</a>
+        <a href="#products" class="menu-link" data-category-link data-category="AirPods">AirPods</a>
+
+        <hr>
+
+        <button class="menu-link" id="menuCartBtn">My Bag</button>
+        <button class="menu-link" id="menuClearBtn">Clear Bag</button>
+        <button class="menu-link" id="menuTopBtn">Back to Top ↑</button>
+
+        <p class="menu-note">
+            Explore the world of Apple products.
+        </p>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <p class="eyebrow">WELCOME TO APPLE STORE</p>
+
+        <h1>
+            Innovation<br>
+            <span>in every detail.</span>
+        </h1>
+
+        <p>
+            Discover the latest Apple products.
+            Designed to make everyday extraordinary.
+        </p>
+
+        <a href="#products" class="hero-link" data-category-link data-category="all">
+            Explore Products →
+        </a>
+
+        <img src="Images/hero.jpg" alt="Apple products" class="hero-image">
+
+    </section>
+
+
+    <!-- PRODUCT FILTERS -->
+
+    <section class="shop-section" id="products">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Explore the lineup.</h2>
+            </div>
+
+            <p>Find something wonderful.</p>
+        </div>
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="iPhone">
+                iPhone
+            </button>
+
+            <button class="filter-btn" data-category="Mac">
+                Mac
+            </button>
+
+            <button class="filter-btn" data-category="iPad">
+                iPad
+            </button>
+
+            <button class="filter-btn" data-category="Watch">
+                Watch
+            </button>
+
+            <button class="filter-btn" data-category="AirPods">
+                AirPods
+            </button>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Apple products..."
+            class="search-input"
+        >
+
+
+        <!-- PRODUCTS WILL APPEAR HERE -->
+
+        <main class="product-grid" id="productGrid"></main>
+
+    </section>
+
+
+    <!-- FEATURE SECTION -->
+
+    <section class="feature" id="mac">
+
+        <div>
+            <p class="eyebrow">POWER MEETS PERFORMANCE</p>
+
+            <h2>MacBook Pro</h2>
+
+            <p>
+                Built for professionals.
+                Designed for everything you imagine.
+            </p>
+
+            <a href="#products" data-category-link data-category="Mac">Explore Mac →</a>
+        </div>
+
+        <img src="Images/mac-feature.jpg" alt="MacBook Pro">
+
+    </section>
+
+
+    <section class="feature light" id="iphone">
+
+        <div>
+            <p class="eyebrow">THE NEXT GENERATION</p>
+
+            <h2>iPhone</h2>
+
+            <p>
+                Powerful technology.
+                Beautifully designed.
+            </p>
+
+            <a href="#products" data-category-link data-category="iPhone">Explore iPhone →</a>
+        </div>
+
+        <img src="Images/iphone-feature.jpg" alt="iPhone">
+
+    </section>
+
+
+    <!-- PRODUCT GALLERY -->
+
+    <section class="gallery-section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">IN THE SPOTLIGHT</p>
+                <h2>Made to be seen.</h2>
+            </div>
+            <p>Real products. Real style.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <figure class="gallery-card large">
+                <img src="Images/macbookair.jpg" alt="MacBook Air">
+                <figcaption>
+                    <span>Mac</span>
+                    <strong>MacBook Air</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+                <img src="Images/iphone17.jpg" alt="iPhone 17">
+                <figcaption>
+                    <span>iPhone</span>
+                    <strong>iPhone 17</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+                <img src="Images/watch.jpg" alt="Apple Watch">
+                <figcaption>
+                    <span>Watch</span>
+                    <strong>Apple Watch</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+                <img src="Images/ipadpro.jpg" alt="iPad Pro">
+                <figcaption>
+                    <span>iPad</span>
+                    <strong>iPad Pro</strong>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-card">
+                <img src="Images/airpods.jpg" alt="AirPods Pro">
+                <figcaption>
+                    <span>AirPods</span>
+                    <strong>AirPods Pro</strong>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Apple</h2>
+
+        <p>Designed by innovation. Inspired by simplicity.</p>
+
+        <div class="footer-links">
+            <a href="#products" data-category-link data-category="all">Shop</a>
+            <a href="#products" data-category-link data-category="iPhone">iPhone</a>
+            <a href="#products" data-category-link data-category="Mac">Mac</a>
+            <a href="#products" data-category-link data-category="iPad">iPad</a>
+            <a href="#products" data-category-link data-category="Watch">Watch</a>
+            <a href="#products" data-category-link data-category="AirPods">AirPods</a>
+        </div>
+
+        <p class="copyright">
+            Copyright © 2026 Apple Store Demo. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- CART OVERLAY -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <!-- SHOPPING CART -->
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="cart-header">
+
+            <h2>Your Bag <span id="cartCount2">0</span></h2>
+
+            <button class="close-btn" id="closeCartBtn">✕</button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems"></div>
+
+
+        <div class="empty-cart" id="emptyCart">
+
+            <div>🛍</div>
+
+            <h3>Your bag is empty.</h3>
+
+            <p>Add something you love.</p>
+
+        </div>
+
+
+        <div class="cart-footer" id="cartFooter">
+
+            <div class="sum-row">
+                <span>Subtotal</span>
+                <span id="subtotal">Rs. 0</span>
+            </div>
+
+            <div class="sum-row">
+                <span>VAT (13%)</span>
+                <span id="tax">Rs. 0</span>
+            </div>
+
+            <div class="sum-row total">
+                <span>Total</span>
+                <span id="total">Rs. 0</span>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Checkout →
+            </button>
+
+            <button class="clear-btn" id="clearCartBtn">
+                Empty Bag
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- NOTIFICATION -->
+
+    <div class="toast" id="toast"></div>
+
+
+</body>
+</html>
